@@ -1,0 +1,15 @@
+{
+  "appId": "com.atharv.gstquickcalc",
+  "appName": "GST QuickCalc",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#101522",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#101522"
+    }
+  }
+}

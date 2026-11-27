@@ -1,0 +1,22 @@
+{
+  "name": "gst-quickcalc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GST QuickCalc Android APK project with AdMob integration",
+  "scripts": {
+    "android:init": "npx cap add android && node scripts/configure-android.mjs && npx capacitor-assets generate --android",
+    "android:sync": "npx cap sync android && node scripts/configure-android.mjs",
+    "android:open": "npx cap open android",
+    "android:apk": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/status-bar": "^6.0.2",
+    "@capacitor-community/admob": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.2.0"
+  }
+}
